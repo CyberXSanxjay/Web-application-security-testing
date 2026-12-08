@@ -145,23 +145,21 @@ The successful exploitation was verified by:
 
 ## 8. Evidence
 
-Screenshots captured during the assessment:
-
 ### 8.1 Original HTTP Request
 
-![Normal Request](evidence/01-normal-request.png)
+![Original HTTP Request](evidence/01normalrequest.png)
 
-### 8.2 SQL Injection Test
+### 8.2 Initial SQL Injection Test
 
-![Injection Test](evidence/02-injection-test.png)
+![SQL Injection Test](evidence/02injectiontest.png)
 
 ### 8.3 Successful Exploitation
 
-![Successful Exploitation](evidence/03-successful-exploitation.png)
+![Successful Exploitation](evidence/03sucessfullexploit.png)
 
 ### 8.4 Lab Completion
 
-![Lab Completion](evidence/04-lab-solved.png)
+![Lab Completion](evidence/04labsolved.png)
 
 ## 9. Security Impact
 
