@@ -12,9 +12,9 @@ This section documents practical SQL Injection testing through authorized PortSw
 
 ## Labs
 
-| Lab | Difficulty | Status |
+| Lab | Platform | Status |
 |---|---|---|
-| Retrieving Hidden Data | Apprentice | Not Started |
+| [Retrieving Hidden Data](01-Retrieving-Hidden-Data/README.md) | PortSwigger | Completed |
 
 ## Tools
 
