@@ -1,2 +1,7 @@
-# Web-application-security-testing
-Practical web application security testing, vulnerability research, PortSwigger labs, and professional penetration testing reports.
+# SQL Injection
+
+## Completed Labs
+
+| Lab | Platform | Status |
+|---|---|---|
+| [Retrieving Hidden Data](01-Retrieving-Hidden-Data/README.md) | PortSwigger | Completed |
