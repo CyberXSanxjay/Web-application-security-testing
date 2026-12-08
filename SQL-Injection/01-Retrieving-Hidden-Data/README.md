@@ -22,7 +22,7 @@
 
 ## 2. Overview
 
-SQL Injection (SQLi) is a web application vulnerability that allow an attacker to interfere with the queries that an application makes to its database. This can can allow an attacker to retrieve a data
+SQL Injection (SQLi) is a web application vulnerability that allows an attacker to interfere with the queries that an application makes to its database. This can allow an attacker to retrieve a data
 that they are not able to retrieve normally. 
 
 In this lab, the objective was to identify and exploit a SQL Injection vulnerability in the product category filtering functionality to retrieve unreleased products.
