@@ -157,7 +157,7 @@ Captured the original product category request using Burp Suite Proxy.
 
 Appended a single quote (`'`) to the category parameter and observed an application error.
 
-![Single Quote Error](evidence/1.png)
+![Single Quote Error](evidence/01.png)
 
 ### 8.3 SQL Comment Testing
 
