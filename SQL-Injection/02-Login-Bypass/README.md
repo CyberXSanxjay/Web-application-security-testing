@@ -56,9 +56,9 @@ The login request was intercepted using Burp Suite Proxy and forwarded to Burp R
 
 **Identified functionality:** User authentication
 
-**Endpoint:** Add the actual login endpoint observed in Burp Suite.
+**Endpoint:** `/login`
 
-**Parameters:** Document the actual username and password parameters observed in your request.
+**Parameters:** `username`, `password`
 
 ## 7. Testing Methodology
 
