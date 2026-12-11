@@ -60,7 +60,7 @@ I used UNION SELECT statements with an increasing number of NULL values to deter
 
 **Response:** HTTP 500 Internal Server Error.
 
-![One NULL value test](evidence/3.png)
+
 
 **Test 2 — Two NULL values**
 
@@ -69,8 +69,6 @@ I used UNION SELECT statements with an increasing number of NULL values to deter
 ```
 
 **Response:** HTTP 200 OK.
-
-![Two NULL values test](evidence/4.png)
 
 The successful response with two NULL values indicated that the original query returned two columns.
 
