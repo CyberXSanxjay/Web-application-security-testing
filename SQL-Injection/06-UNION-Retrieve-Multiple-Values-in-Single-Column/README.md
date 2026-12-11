@@ -139,7 +139,7 @@ Authentication was successful, and the PortSwigger congratulations message confi
 | Database table | `users` |
 | Extracted fields | Username and password |
 | Concatenation operator | `||` |
-| Separator | `~~` |
+| Separator | `~` |
 | Authentication | Administrator login successful |
 | Lab status | Completed |
 
