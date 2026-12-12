@@ -87,6 +87,8 @@ I modified the query to include the DUAL table.
 
 Next, I tested a UNION SELECT statement containing two NULL values.
 
+one-column query with DUAL still returned HTTP 500, while the two-column query returned HTTP 200. This suggests the column-count mismatch was the reason the one-column UNION failed; DUAL handles Oracle's FROM requirement.
+
 **Test 3 — UNION SELECT with two NULL values**
 
 ```sql
@@ -130,6 +132,16 @@ I used the following payload:
 ```
 
 **Result:** HTTP 200 OK.
+
+The application returned the following Oracle database version information:
+
+**Retrieved Database Version:**
+
+```text
+Oracle Database 11g Express Edition Release 11.2.0.2.0 - 64bit Production
+```
+
+This confirmed that the target application was using Oracle Database 11g Express Edition, version 11.2.0.2.0 (64-bit).
 
 The application response displayed Oracle database version information through the `BANNER` column of the `v$version` view.
 
