@@ -201,15 +201,21 @@ Password: e1husa3va0ryxa4kg3ic
 
 ![Extracted Credentials](evidence/9.png)
 
-### Step 9: Administrator Login and Lab Completion
+### Step 9: Administrator Login
 
 I opened the login page and entered the extracted administrator credentials.
 
-The application successfully authenticated me as the administrator, and the PortSwigger lab displayed the completion message.
 
 **Evidence:**
 
 ![Administrator Login and Lab Completion](evidence/10.png)
+
+### Step 10: Lab Completion
+
+The application successfully authenticated me as the administrator, and the PortSwigger lab displayed the completion message.
+
+![Administrator Login and Lab Completion](evidence/11.png)
+
 
 ---
 
