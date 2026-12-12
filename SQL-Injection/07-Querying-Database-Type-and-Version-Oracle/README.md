@@ -87,8 +87,6 @@ I modified the query to include the DUAL table.
 
 Next, I tested a UNION SELECT statement containing two NULL values.
 
-one-column query with DUAL still returned HTTP 500, while the two-column query returned HTTP 200. This suggests the column-count mismatch was the reason the one-column UNION failed; DUAL handles Oracle's FROM requirement.
-
 **Test 3 — UNION SELECT with two NULL values**
 
 ```sql
@@ -98,6 +96,7 @@ one-column query with DUAL still returned HTTP 500, while the two-column query r
 **Result:** HTTP 200 OK.
 
 The successful response indicated that the original query returned two columns.
+one-column query with DUAL still returned HTTP 500, while the two-column query returned HTTP 200. This suggests the column-count mismatch was the reason the one-column UNION failed; DUAL handles Oracle's FROM requirement.
 
 ### 6.4 Identifying Text-Compatible Columns
 
