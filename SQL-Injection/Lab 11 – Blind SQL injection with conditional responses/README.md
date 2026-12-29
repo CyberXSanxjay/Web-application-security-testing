@@ -27,7 +27,7 @@ I first intercepted the initial request using Burp Suite and identified the para
 
 I started by injecting a single quote and then tested Boolean-based conditions to understand how the application responded.
 
-**Initial evidence:** `0.png`
+![Initial request](evidence/0.png)
 
 ## 3. Identifying Boolean-Based SQL Injection
 
@@ -47,7 +47,7 @@ The application displayed the "Welcome back" message.
 
 This indicated that the injected condition evaluated to true.
 
-**Evidence:** `1.png`
+![True condition](evidence/1.png)
 
 ### False condition
 
@@ -63,7 +63,7 @@ The "Welcome back" message was not displayed.
 
 This confirmed that the application's response changed depending on whether the injected SQL condition was true or false.
 
-**Evidence:** `2.png`
+![False condition](evidence/2.png)
 
 ## 4. Checking Whether the Users Table Exists
 
@@ -81,7 +81,7 @@ The application displayed the "Welcome back" message.
 
 This indicated that the query returned a matching record from the `users` table.
 
-**Evidence:** `3.png`
+![Users table verification](evidence/3.png)
 
 ## 5. Checking for the Administrator Account
 
@@ -99,7 +99,8 @@ The application displayed the "Welcome back" message.
 
 This confirmed that an account with the username `administrator` existed.
 
-**Evidence:** `4.png`
+![Administrator verification](evidence/4.png)
+
 
 ## 6. Determining the Administrator Password Length
 
@@ -127,7 +128,7 @@ The application displayed the "Welcome back" message when the password length wa
 
 Therefore, the administrator password contained **20 characters**.
 
-**Evidence:** `5.png`
+![Password length](evidence/5.png)
 
 *Note: I did not capture a screenshot of the initial password-length test.*
 
@@ -149,7 +150,7 @@ The application did not display the "Welcome back" message.
 
 This indicated that the first character was not `a`.
 
-**Evidence:** `6.png`
+![First character test](evidence/6.png)
 
 ## 8. Extracting the First Password Character Using Burp Intruder
 
@@ -165,11 +166,11 @@ To automate the character discovery process, I sent the request to Burp Suite In
 
 I configured Burp Intruder to test possible characters at the first password position.
 
-**Evidence:** `7.png` – Sniper attack configuration.
+![Sniper configuration](evidence/7.png)  Sniper attack configuration.
 
 After starting the attack, I analysed the responses using the "Welcome back" message to identify the matching character.
 
-**Evidence:** `8.png` – Sniper attack results.
+![Sniper results](evidence/8.png)  Sniper attack results.
 
 ## 9. Extracting the Complete Password Using Cluster Bomb
 
@@ -196,7 +197,7 @@ Burp Intruder tested the combinations and used the "Welcome back" response to id
 
 By analysing the successful matches, I reconstructed the administrator password.
 
-**Evidence:** `9.png` – Cluster Bomb attack results.
+![Cluster Bomb results](evidence/9.png)  Cluster Bomb attack results.
 
 ## 10. Administrator Login Verification
 
@@ -204,15 +205,14 @@ After retrieving the administrator credentials, I navigated to the login page an
 
 The application accepted the credentials and authenticated me as the administrator.
 
-**Evidence:** `10.png` – Administrator login.
+![Administrator login](evidence/10.png) Administrator login.
 
 ## 11. Lab Completion
 
 After successfully logging in, the application displayed the lab completion congratulations message.
 
 This confirmed that the blind SQL injection vulnerability had been successfully exploited.
-
-**Evidence:** `11.png` – Lab completion message.
+![Lab completion](evidence/11.png) Lab completion message.
 
 ## 12. Vulnerability Impact
 
